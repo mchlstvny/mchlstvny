@@ -6,7 +6,7 @@
 
 <!--  Introduction -->
 ## 💕 About Me
-- 🎓 Currently studying **Informatics** (soon-to-be full-stack queen 👑)
+- 🎓 Currently studying **Informatics** (soon-to-be full-stack progammer)
 - 💻 Passionate about **building interactive & beautiful web apps**
 - 🌈 Interested in **UI/UX design**
 - ☕ Surviving uni with **tea, and good playlists**
