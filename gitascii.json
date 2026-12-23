@@ -1,0 +1,211 @@
+{
+  "widgets": [
+    {
+      "widgetId": "header",
+      "name": "Header Widget",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 800,
+        "height": 98
+      },
+      "config": {
+        "backgroundColor": "#0d1117",
+        "hideBorder": true,
+        "hideDecorations": false,
+        "showTitle": true,
+        "animationType": "none",
+        "animationPreviewKey": 10
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 1,
+      "instanceId": "widget_1797922467254_0"
+    },
+    {
+      "widgetId": "avatar",
+      "name": "Avatar Widget",
+      "position": {
+        "x": 2,
+        "y": 110
+      },
+      "size": {
+        "width": 150,
+        "height": 150
+      },
+      "config": {},
+      "locked": false,
+      "visible": true,
+      "zIndex": 2,
+      "instanceId": "widget_1797922467254_1"
+    },
+    {
+      "widgetId": "bio",
+      "name": "Bio Widget",
+      "position": {
+        "x": 166,
+        "y": 110
+      },
+      "size": {
+        "width": 634,
+        "height": 150
+      },
+      "config": {
+        "customBio": "Exploring things, writing code, and learning along the way.",
+        "hideBorder": false,
+        "hideDecorations": false,
+        "showTitle": false,
+        "lockAspectRatio": false
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 3,
+      "instanceId": "widget_1797922467254_2"
+    },
+    {
+      "widgetId": "tech-stack",
+      "name": "Tech-stack Widget",
+      "position": {
+        "x": 0,
+        "y": 272
+      },
+      "size": {
+        "width": 800,
+        "height": 140
+      },
+      "config": {
+        "selectedTechs": [
+          "reactnative",
+          "tailwind",
+          "bootstrap",
+          "react",
+          "laravel",
+          "spring",
+          "mysql",
+          "js",
+          "ts",
+          "html",
+          "css",
+          "py",
+          "cs",
+          "java",
+          "php",
+          "dart",
+          "sqlite",
+          "github",
+          "figma",
+          "postman"
+        ],
+        "animationType": "none",
+        "animationPreviewKey": 2,
+        "hideBorder": false
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 4,
+      "instanceId": "widget_1797922467254_3"
+    },
+    {
+      "widgetId": "github-readme-stats",
+      "name": "Github-readme-stats Widget",
+      "position": {
+        "x": 0,
+        "y": 428
+      },
+      "size": {
+        "width": 390,
+        "height": 210
+      },
+      "config": {
+        "countPrivate": true,
+        "includeAllCommits": true,
+        "hideRank": false,
+        "hideBorder": false,
+        "accentColor": "#88c0d0",
+        "textColor": "#88c0d0",
+        "statType": "stats"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 5,
+      "instanceId": "widget_1797922467254_4"
+    },
+    {
+      "widgetId": "streak-stats",
+      "name": "Streak-stats Widget",
+      "position": {
+        "x": 410,
+        "y": 428
+      },
+      "size": {
+        "width": 390,
+        "height": 210
+      },
+      "config": {
+        "lockAspectRatio": false,
+        "hideBorder": false
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 6,
+      "instanceId": "widget_1797922467254_5"
+    },
+    {
+      "instanceId": "widget_4dc4098c-cda3-41cf-a249-fcdabfec204f",
+      "widgetId": "minecraft-hud",
+      "name": "Minecraft-hud Widget",
+      "position": {
+        "x": 0,
+        "y": 838
+      },
+      "size": {
+        "width": 800,
+        "height": 256
+      },
+      "config": {
+        "hideBorder": true
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 7
+    },
+    {
+      "instanceId": "widget_4ddf14ab-5a9c-47c9-85dc-6afe476733c4",
+      "widgetId": "terminal-info",
+      "name": "Terminal-info Widget",
+      "position": {
+        "x": 4,
+        "y": 650
+      },
+      "size": {
+        "width": 788,
+        "height": 176
+      },
+      "config": {
+        "headerColor": "#c5ff4a",
+        "labelColor": "#ffa657",
+        "dotColor": "#484f58",
+        "valueColor": "#f0f6fc",
+        "statsValColor": "#79c0ff",
+        "dividerColor": "#30363d"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 10
+    }
+  ],
+  "globalStyles": {
+    "backgroundColor": "#09090b",
+    "textColor": "#f4f4f5",
+    "accentColor": "#a1a1aa",
+    "borderColor": "#27272a",
+    "fontFamily": "'Inter Tight', sans-serif",
+    "borderRadius": 12,
+    "padding": 24,
+    "themeMode": "auto",
+    "templateStyle": "bento_grid"
+  },
+  "templateId": "bento_grid"
+}
